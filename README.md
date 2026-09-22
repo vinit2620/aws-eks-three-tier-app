@@ -1,5 +1,5 @@
 **Executive Summary**
-This repository documents my implementation of the #TWSThreeTierAppChallenge. Rather than a simple deployment, I focused on "DevOpsifying" the infrastructure lifecycle of a Three-Tier Web Application (ReactJS, NodeJS, MongoDB).
+This repository documents my implementation of the #ThreeTierAppChallenge. Rather than a simple deployment, I focused on "DevOpsifying" the infrastructure lifecycle of a Three-Tier Web Application (ReactJS, NodeJS, MongoDB).
 
 Using a Bastion Host (EC2) as my centralized management plane, I orchestrated the provisioning of a high-availability Amazon EKS (v1.31) cluster, implemented secure IAM-to-RBAC mappings, and established logical isolation through Kubernetes namespaces.
 
